@@ -78,16 +78,22 @@ var LEVELS = [
     id: `B2`, pt: `Avançado`, fr: `Indépendant`, exam: `DIPLE`, tone: `cobalto`,
     desc: `Argumenter, rapporter des propos, jouer sur les registres. Les grandes spécificités portugaises : infinitif personnel et subjonctif futur.`,
     programme: [
-      { id: `inf-pessoal`,   label: `Infinitivo pessoal` },
-      { id: `conj-futuro`,   label: `Futuro do conjuntivo` },
-      { id: `conj-imperf`,   label: `Imperfeito do conjuntivo` },
-      { id: `mais-que-perf`, label: `Mais-que-perfeito simples et composé` },
-      { id: `contraccoes`,   label: `Contractions de pronoms (mo, lho, no-lo)` },
-      { id: `passiva`,       label: `Voix passive et se impersonnel` },
-      { id: `indireto`,      label: `Discours indirect` },
-      { id: `concordancia`,  label: `Concordance des temps` },
-      { id: `familias`,      label: `Familles de mots` },
-      { id: `idiomaticas`,   label: `Expressions idiomatiques (pois, estar com os azeites…)` }
+      { id: `inf-pessoal`,   label: `Infinitivo pessoal : l'infinitif qui se conjugue` },
+      { id: `conj-futuro`,   label: `Futuro do conjuntivo : quando puderes, se quiseres` },
+      { id: `conj-imperf`,   label: `Imperfeito do conjuntivo : queria que fosses` },
+      { id: `condicionais`,  label: `Hypothèses : se tivesse… teria, se fosse… seria` },
+      { id: `mais-que-perf`, label: `Mais-que-perfeito simples et composé (fora, tinha sido)` },
+      { id: `contraccoes`,   label: `Contractions de pronoms : mo, to, lho, no-la` },
+      { id: `mesoclise`,     label: `Mésoclise : dir-lhe-ei, far-se-ia` },
+      { id: `passiva`,       label: `Voix passive et se passif (vendem-se, é feita)` },
+      { id: `indireto`,      label: `Discours indirect : disse que tinha, perguntou se` },
+      { id: `concordancia`,  label: `Concordance des temps au conjonctif` },
+      { id: `conj-perfeito`, label: `Passé du conjonctif : lamento que tenha acontecido` },
+      { id: `concessivas`,   label: `Concession : por mais que, ainda que, quer… quer` },
+      { id: `registos`,      label: `Tu, você, o senhor : les formes d'adresse` },
+      { id: `marcadores`,    label: `Marqueurs de l'oral : pois, olha, pronto, lá, é que` },
+      { id: `familias`,      label: `Familles de mots : mar, maré, marítimo…` },
+      { id: `idiomaticas`,   label: `Proverbes : quem não tem cão caça com gato…` }
     ]
   }
 ];
@@ -99,5 +105,6 @@ var GRAMMAR_CATS = [
   `Pronoms clitiques`,
   `Morphologie et dérivation`,
   `Syntaxe avancée`,
-  `Expressions idiomatiques`
+  `Expressions idiomatiques`,
+  `Registres et oral`
 ];

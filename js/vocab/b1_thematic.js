@@ -13,7 +13,7 @@ var B1_VOCAB_THEMATIC = [
     intro: `Sécheresses, incendies, montée de la mer : le Portugal est en première ligne du changement climatique. Il produit aussi une grande part de son électricité avec le vent, l'eau et le soleil.`,
     words: [
       {w:`alterações climáticas`, p:`aɫtɨɾɐˈsõjʃ kliˈmatikɐʃ`, fr:`changement climatique (litt. « altérations climatiques »)`, b:`alteração`, gr:`nom féminin pluriel`},
-      {w:`aquecimento global`, p:`ɐkɛsiˈmẽtu ɡluˈbaɫ`, fr:`réchauffement climatique`, b:`aquecer + -mento`, gr:`nom masculin`},
+      {w:`onda de calor`, p:`ˈõdɐ dɨ kɐˈloɾ`, fr:`vague de chaleur, canicule`, b:`onda ; calor`, gr:`nom féminin`},
       {w:`ambiente`, p:`ɐ̃biˈẽtɨ`, fr:`environnement ; ambiance`, b:`ambiente`, gr:`nom masculin`},
       {w:`poluição`, p:`puluiˈsɐ̃w`, fr:`pollution`, b:`poluir + -ção`, gr:`nom féminin`},
       {w:`seca`, p:`ˈsekɐ`, fr:`sécheresse ; (familier) corvée, ennui : que seca! = quelle barbe !`, b:`seca`, gr:`nom féminin`},
@@ -96,7 +96,7 @@ var B1_VOCAB_THEMATIC = [
       {w:`Loja do Cidadão`, p:`ˈlɔʒɐ du sidɐˈdɐ̃w`, fr:`maison de services publics, guichet unique`, b:`loja`, gr:`nom propre`},
       {w:`senha`, p:`ˈsɐɲɐ`, fr:`ticket (file d'attente) ; mot de passe`, b:`senha`, gr:`nom féminin`},
       {w:`marcação`, p:`mɐɾkɐˈsɐ̃w`, fr:`rendez-vous (administratif, chez le coiffeur) ; marcar = prendre rendez-vous`, b:`marcar + -ção`, gr:`nom féminin`},
-      {w:`atestado`, p:`ɐtɨʃˈtadu`, fr:`certificat, attestation ; atestado de residência`, b:`atestar`, gr:`nom masculin`},
+      {w:`certidão`, p:`sɨɾtiˈdɐ̃w`, fr:`extrait officiel (certidão de nascimento = acte de naissance)`, b:`certidão (pl. certidões)`, gr:`nom féminin`},
       {w:`prazo`, p:`ˈpɾazu`, fr:`délai, date limite`, b:`prazo`, gr:`nom masculin`},
       {w:`preencher`, p:`pɾiẽˈʃeɾ`, fr:`remplir (un formulaire)`, b:`preencher · verbe en -er`, gr:`verbe`},
       {w:`impresso`, p:`ĩˈpɾɛsu`, fr:`formulaire (papier) ; aussi : imprimé`, b:`imprimir → impresso`, gr:`nom masculin`}

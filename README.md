@@ -16,12 +16,12 @@ calcada/
 │   │   ├── a1.js           ← 16 textes (fil rouge : Marta, Rui et la famille)
 │   │   ├── a2.js           ← 16 textes (souvenirs, projets, récit au passé)
 │   │   ├── b1.js           ← 16 textes (opinion, actualité, culture, expressions)
-│   │   └── b2.js           ← 1 texte : « Uma casa em Lisboa »
+│   │   └── b2.js           ← 16 textes (registres, écrit formel, oral, proverbes)
 │   ├── vocab/
 │   │   ├── a1_thematic.js  ← 10 thèmes, 113 mots
 │   │   ├── a2_thematic.js  ← 10 thèmes, 104 mots
 │   │   ├── b1_thematic.js  ← 10 thèmes, 120 mots
-│   │   └── b2_thematic.js  ← 5 thèmes, 55 mots
+│   │   └── b2_thematic.js  ← 10 thèmes, 120 mots
 │   └── app.js              ← BRIQUE FINALE : interface (ne connaît aucun contenu)
 ├── tools/
 │   ├── check.js            ← contrôle des données (API, champs, doublons, programme)
@@ -40,7 +40,7 @@ Les apostrophes françaises (`l'idée`) et les guillemets portugais (`«…»`) 
 
 ## Ajouter un texte
 
-Dans `js/data/b2.js` (ou le niveau voulu), copier le bloc `T1`, le renommer `T2`, l'ajouter à `return [T1, T2];`.
+Dans le fichier du niveau voulu (`js/data/b2.js`…), copier un bloc `T…` existant, lui donner un nouveau numéro et l'ajouter à la liste `return [T1, …];` en fin de fichier.
 
 - `sentences` : une liste de phrases, chaque phrase une liste de blocs `{w, p, t}`.
   `x:1` marque une expression figée, `ff:1` un faux ami.
